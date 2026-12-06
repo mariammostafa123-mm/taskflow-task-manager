@@ -8,7 +8,7 @@ A simple, responsive task management web app built with plain HTML, CSS and Java
 
 ## Live Demo
 
-🔗 `PUT-YOUR-VERCEL-LINK-HERE`
+🔗 `https://taskflow-pink-psi.vercel.app`
 
 ## Screenshots
 
@@ -68,7 +68,7 @@ No installation is needed.
 **Option 1 – Open directly**
 1. Clone the repository:
    ```bash
-   git clone https://github.com/USERNAME/taskflow-task-manager.git
+   git clone https://github.com/mariammostafa123-mm/taskflow-task-manager.git
    ```
 2. Open the folder and double-click `index.html`.
 
@@ -116,11 +116,14 @@ I used **Claude** (Anthropic) to generate the first version of the code. After t
 
 ## Team Contribution
 
-`WRITE-YOUR-NAME-AND-WHAT-YOU-DID-HERE`
+`Maryam Mostafa: used Claude to generate the first version, then reviewed and tested every feature, split the code into HTML/CSS/JS files, organized the Git commits, and deployed the project on Vercel.`
 
 ## Challenges
 
-`WRITE-YOUR-OWN-CHALLENGES-HERE` (for example: separating the single file into HTML/CSS/JS files and fixing the file links, handling the empty state when filters return nothing, keeping data after refresh).
+`- Splitting the single file into separate HTML, CSS and JS files, then fixing the file links so the styles and scripts load.
+- Fixing the remote URL in Git after leaving a placeholder username in it.
+- Connecting the GitHub repository to Vercel so every push deploys automatically.
+- Renaming the screenshots folder so the README images show correctly.` (for example: separating the single file into HTML/CSS/JS files and fixing the file links, handling the empty state when filters return nothing, keeping data after refresh).
 
 ## Future Improvements
 
@@ -142,7 +145,7 @@ I used **Claude** (Anthropic) to generate the first version of the code. After t
 
 ## رابط التطبيق
 
-🔗 `حطي-رابط-فيرسل-هنا`
+🔗 `https://taskflow-pink-psi.vercel.app`
 
 ## صور من التطبيق
 
@@ -192,7 +195,7 @@ I used **Claude** (Anthropic) to generate the first version of the code. After t
 **الطريقة الأولى: فتح مباشر**
 1. اعملي Clone للمشروع:
    ```bash
-   git clone https://github.com/USERNAME/taskflow-task-manager.git
+   git clone https://github.com/mariammostafa123-mm/taskflow-task-manager.git
    ```
 2. افتحي الفولدر واعملي دبل كليك على `index.html`.
 
@@ -240,11 +243,14 @@ HTML5 · CSS3 (Variables, Grid, Flexbox, Media Queries) · JavaScript (ES6) · L
 
 ## مساهمتي في الفريق
 
-`اكتبي-اسمك-وإيه-اللي-عملتيه-هنا`
+`مريم مصطفى: استخدمت Claude في النسخة الأولى من الكود، وبعدين راجعت وجربت كل Feature، وقسمت الكود لملفات HTML و CSS و JS، ونظمت الـ Commits، ونشرت المشروع على Vercel.`
 
 ## التحديات
 
-`اكتبي-التحديات-بتاعتك-هنا` (مثلًا: فصل الملف الواحد لـ HTML و CSS و JS وإصلاح روابط الملفات، والتعامل مع حالة عدم وجود نتائج بعد الفلترة، وحفظ البيانات بعد الـ Refresh).
+`-- فصل الملف الواحد لملفات HTML و CSS و JS، وإصلاح روابط الملفات عشان التصميم والكود يشتغلوا.
+- تصليح رابط الـ remote في Git بعد ما كان فيه اسم مستخدم تجريبي.
+- ربط الـ Repository بـ Vercel عشان أي Push يتنشر لوحده.
+- تغيير اسم فولدر الصور عشان الصور تظهر صح في الـ README.` (مثلًا: فصل الملف الواحد لـ HTML و CSS و JS وإصلاح روابط الملفات، والتعامل مع حالة عدم وجود نتائج بعد الفلترة، وحفظ البيانات بعد الـ Refresh).
 
 ## تطويرات مستقبلية
 
